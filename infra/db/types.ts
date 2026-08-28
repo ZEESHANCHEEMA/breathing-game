@@ -1,0 +1,18 @@
+export type TableName =
+    | 'users'
+    | 'auth'
+    | 'auth_blacklist'
+    | 'statistics'
+    | 'biometric_keys'
+    | 'practices_sessions'
+    | 'summaries'
+    | 'journal_entries'
+    | 'tasks'
+    | 'credits'
+    | 'credit_transactions'
+    | 'daily_affirmations'
+    | 'mystery_challenges'
+    | 'ai_reflections'
+    | 'sleep_audios'
+    | 'community_posts'
+    | 'stress_compass_entries';

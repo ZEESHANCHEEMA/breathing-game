@@ -1,0 +1,1 @@
+export { getCheckLockedFeatureAccess } from './getCheckLockedFeatureAccess';
