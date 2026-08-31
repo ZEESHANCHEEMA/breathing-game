@@ -1,0 +1,9 @@
+{
+  "name": "breathing-game",
+  "private": true,
+  "scripts": {
+    "start": "npm start --prefix mobile",
+    "ios": "npm run ios --prefix mobile",
+    "android": "npm run android --prefix mobile"
+  }
+}

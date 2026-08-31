@@ -4,3 +4,9 @@
 node_modules
 dist
 *.log
+.expo
+mobile/.expo
+mobile/dist
+mobile/web-build
+mobile/expo-env.d.ts
+*.tsbuildinfo

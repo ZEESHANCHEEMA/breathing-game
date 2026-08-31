@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Breathing Game",
+    "slug": "breathing-game",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "breathinggame",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.breathinggame.app"
+    },
+    "android": {
+      "package": "com.breathinggame.app",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
